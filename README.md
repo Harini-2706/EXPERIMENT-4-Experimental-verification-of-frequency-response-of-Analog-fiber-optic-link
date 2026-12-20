@@ -55,7 +55,9 @@ Fiber optic links can be used for transmission of digital as well as analog sign
 ---
 
 ## TABULATION  
-**Transmission through Analog Link**
+**Transmission through Analog Link**<img width="1280" height="1100" alt="WhatsApp Image 2026-12-12 at 6 36 55 PM" src="https://github.com/user-attachments/assets/55b41973-1fe6-48b4-93c5-52e245a687ff" />
+
+
 
 | Frequency (Hz) | Output Signal Amplitude (Vo) | Gain = Vo/Vi | Gain in dB |
 |----------------|------------------------------|--------------|------------|
@@ -64,6 +66,8 @@ Fiber optic links can be used for transmission of digital as well as analog sign
 ---
 
 ## MODEL GRAPH
+<img width="1350" height="990" alt="image" src="https://github.com/user-attachments/assets/bc7a3d51-ee11-4bd5-9b33-c4e9c1c3d9fd" />
+
 
 *(Insert model graph here)*
 
@@ -72,3 +76,4 @@ Fiber optic links can be used for transmission of digital as well as analog sign
 ## RESULT
 
 *(Summarize observations and conclusions here)*
+](https://github.com/lathar-gif/EXPERIMENT-4-Experimental-verification-of-frequency-response-of-Analog-fiber-optic-link)
